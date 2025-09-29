@@ -1,0 +1,11 @@
+/* src/global.css */
+:root {
+  /* Ask the browser to render native form controls in dark mode */
+  color-scheme: dark;
+}
+
+/* Extra safety: force default select popup colors where supported */
+select, option {
+  background-color: #0b0b0c !important;
+  color: #e5e5e5 !important;
+}
